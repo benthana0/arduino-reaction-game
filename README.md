@@ -4,7 +4,7 @@ A reaction game with a **wireless four-digit scoreboard**.
 
 One of three LEDs lights up at random. Press the matching button within **2 seconds** to earn **100 points** and play a tone. A wrong press leaves the round open until time runs out. Turn the knob to change the pitch.
 
-**[▶ Watch the gameplay demo](media/demo.MOV)**
+**[▶ Watch the gameplay demo](https://youtu.be/ZgNnawXVBjQ)**
 
 | Nano - Game controller | Uno - Wireless scoreboard |
 | :---: | :---: |
