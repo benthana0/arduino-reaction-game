@@ -4,11 +4,11 @@ A reaction game with a **wireless four-digit scoreboard**.
 
 One of three LEDs lights up at random. Press the matching button within **2 seconds** to earn **100 points** and play a tone. A wrong press leaves the round open until time runs out. Turn the knob to change the pitch.
 
-**[▶ Watch the gameplay demo](media/demo.mov)**
+**[▶ Watch the gameplay demo](media/demo.MOV)**
 
 | Nano - Game controller | Uno - Wireless scoreboard |
 | :---: | :---: |
-| ![Arduino Nano with the game buttons, LEDs and piezo](media/nano.heic) | ![Arduino Uno with the radio receiver and four-digit display](media/uno.heic) |
+| ![Arduino Nano with the game buttons, LEDs and piezo](media/nano.HEIC) | ![Arduino Uno with the radio receiver and four-digit display](media/uno.HEIC) |
 
 ## How it works
 
