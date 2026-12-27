@@ -8,7 +8,7 @@ One of three LEDs lights up at random. Press the matching button within **2 seco
 
 | Nano - Game controller | Uno - Wireless scoreboard |
 | :---: | :---: |
-| ![Arduino Nano with the game buttons, LEDs and piezo](media/nano.HEIC) | ![Arduino Uno with the radio receiver and four-digit display](media/uno.HEIC) |
+| ![Arduino Nano with the game buttons, LEDs and piezo](media/nano.png) | ![Arduino Uno with the radio receiver and four-digit display](media/uno.png) |
 
 ## How it works
 
